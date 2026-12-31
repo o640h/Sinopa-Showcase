@@ -26,4 +26,4 @@ Written in C++23 with Qt Quick, for Windows, Linux and macOS.
 - **Accuracy:** the GPU's results are tested against a separate C++ renderer
 - **Neural networks:** denoise and the object and depth masks run on your own machine
 
-Sinopa is heading for early access, so its source is private for now.
+Sinopa Landing Page: ...
