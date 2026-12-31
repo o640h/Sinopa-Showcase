@@ -15,7 +15,7 @@ Edits never touch the original, and the photo keeps up with every slider as you 
 - **Retouch & Crop:** heal, clone, straighten and level
 - **Library:** your own folders, with ratings, labels and edits copied across photos
 
-![A photo of a blue tit on a branch, before and after editing in Sinopa](assets/before-after.jpg)
+![A photo of a great tit on a branch, before and after editing in Sinopa](assets/before-after.jpg)
 
 ## How It's Built
 
